@@ -5,3 +5,6 @@ Here's my documentation.
 | col1 | col2 | col3 |
 --- | --- | ---
 | col1 text | col2 text | col3 text |
+
+
+![Demo picture](https://github.com/AashnaDiwan/user-assistance-work-samples/blob/main/sample1.jpg)
